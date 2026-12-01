@@ -1,0 +1,47 @@
+:root{
+    --color-fondo: #E9DFC9;
+    --rojo: #D65A42;
+    --azul: #4D8ABA;
+    --amarillo:#F5C152 linear-gradient(90deg, rgba(245, 193, 82, 1) 0%, rgba(199, 132, 87, 1) 68%);
+    --morado: #43366E;
+}
+
+*{
+    margin: 30px auto;
+}
+
+div{
+    border-radius: 300px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 300px;
+    height: 300px;
+}
+
+p{
+    margin: 0;
+    text-align: center;
+}
+
+#circulo1{
+    background-image: url(https://picsum.photos/id/1018/600/600);
+}
+
+#circulo1 p{
+    background-color: var(--rojo);
+    border-top-left-radius: 300px;
+    border-top-right-radius: 300px;
+    height: 50%;
+}
+
+#circulo2{
+    background-image: url(https://picsum.photos/id/1015/600/600);
+}
+
+#circulo3{
+    background-image: url(https://picsum.photos/id/1016/600/600);
+}
+
+#circulo4{
+    background-image: url(https://picsum.photos/id/1019/600/600);
+}

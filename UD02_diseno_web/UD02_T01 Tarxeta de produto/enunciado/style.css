@@ -1,0 +1,65 @@
+:root {
+    --verde-claro: rgb(146, 239, 208);
+    --verde: rgb(79, 231, 160);
+    --verde-oscuro: rgb(22, 58, 46);
+    --amarillo-claro: khaki;
+    --oro: rgb(205, 174, 0);
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+}
+
+article {
+    width: 300px;
+    border-top-left-radius: 0.1em;
+    border-top-right-radius: 1em;
+    border-bottom-left-radius: 1em;
+    border-bottom-right-radius: 1em;
+    box-shadow: 0.1em 0.1em 1em;
+    margin: auto;
+}
+
+img {
+    width: 200px;
+}
+
+.imagen {
+
+}
+
+.descripcion h1 {
+
+}
+
+.descripcion a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.precio {
+    background-color: var(--verde-claro);
+    color: var(--verde-oscuro);
+    display: block;
+
+}
+
+.comprar{
+    background-color: var(--verde);
+    color: var(--verde-oscuro);
+    display: block;
+}
+
+.valoracion{
+    background-color: var(--amarillo-claro);
+    color: var(--oro);
+    display: block;
+    padding-left: 10rem;
+    padding-right: 1rem;
+
+}
+
+.descripcion p{
+
+}
