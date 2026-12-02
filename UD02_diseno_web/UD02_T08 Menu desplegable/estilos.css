@@ -1,6 +1,6 @@
 nav{
-    width: 200px;
-    background-color: pink;
+    width: 150px;
+    background-color: whitesmoke;
 }
 
 ul{
@@ -10,17 +10,17 @@ ul{
 
 li{
     border: 1px solid black;
-    border-radius: 0.25rem;
 }
 
 a{
     display: block;
-    padding: 0.25rem;
+    padding: 0.5rem;
     text-decoration: none;
 }
 
 a:hover{
-    background-color: lime;
+    background-color: #E0FFFF;
+    color: #3296FF;
 }
 
 ul > li{
@@ -28,11 +28,11 @@ ul > li{
 }
 
 ul > li > ul{
-    background-color: aqua;
+    background-color: whitesmoke;
     position: absolute;
     top: 0;
     left: 100%;
-    width: max-content;
+    width: 150px;
     display: none;
 }
 
