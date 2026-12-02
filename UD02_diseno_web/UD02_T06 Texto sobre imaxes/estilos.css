@@ -1,0 +1,53 @@
+.marco{
+    width: 400px;
+    display: inline-block;
+    border: 1px solid #FE5656;
+    position: relative;
+}
+
+img{
+    display: block;
+}
+
+h2{
+  font-family: arial, sans-serif;
+  background-color: black;
+  color: white;
+  padding: 0.125em;
+  box-sizing: border-box;
+}
+
+.top{
+  position: absolute;
+  top: 0.5em;
+  left: 0.5em;
+  margin: 0;
+  width: calc(100% - 1em);
+}
+
+.bottom{
+  position: absolute;
+  bottom: 0.5em;
+  left: 0.5em;
+  margin: 0;
+  width: calc(100% - 1em);
+}
+
+.left{
+  position: absolute;
+  top: 0.5em;
+  left: 0.5em;
+  margin: 0;
+  height: calc(100% - 1em);
+  writing-mode: vertical-lr;
+  text-orientation: upright;
+}
+
+.right{
+  position: absolute;
+  top: 0.5em;
+  right: 0.5em;
+  margin: 0;
+  height: calc(100% - 1em);
+  writing-mode: vertical-lr;
+}
