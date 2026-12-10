@@ -1,0 +1,52 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    background-color: #A5A5A5;
+    margin-bottom: 2rem;
+}
+
+nav ul{
+    display: flex;
+    padding: 0;
+}
+
+nav ul li{
+    background-color: #5B9BD5;
+    list-style: none;
+    text-align: center;
+    border: 1.5px solid #41729D;
+    padding: 0.6rem 1rem;
+    width: 6rem;
+}
+
+nav ul li a{
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+
+.izquierda{
+    justify-content: left;
+}
+
+.derecha{
+    justify-content: right;
+}
+
+.total{
+    justify-content: center;
+}
+
+.total li{
+    flex-grow: 100%;
+}
+
+.espacio-en-medio{
+    justify-content: space-between;
+}
+
+.espacio-alrededor{
+    justify-content: space-around;
+}
