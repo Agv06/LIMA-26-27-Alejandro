@@ -5,11 +5,13 @@
 nav{
     background-color: #A5A5A5;
     margin-bottom: 2rem;
+    display: flex;
 }
 
 nav ul{
     display: flex;
     padding: 0;
+    margin: 0;
 }
 
 nav ul li{
@@ -35,18 +37,21 @@ nav ul li a{
     justify-content: right;
 }
 
-.total{
+.total ul{
     justify-content: center;
+    flex: 1;
 }
 
 .total li{
-    flex-grow: 100%;
+    flex: 1;
 }
 
-.espacio-en-medio{
+.espacio_en_medio ul{
     justify-content: space-between;
+    flex: 1;
 }
 
-.espacio-alrededor{
+.espacio_alrededor ul{
     justify-content: space-around;
+    flex: 1;
 }
