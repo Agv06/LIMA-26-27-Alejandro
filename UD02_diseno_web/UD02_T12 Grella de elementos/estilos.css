@@ -1,0 +1,17 @@
+div.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+div.elemento{
+    background-color: #D7D7D7;
+    border-radius: 0.5rem;
+    border: 0.01rem solid #383838;
+    text-align: center;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    min-height: 30px;
+    padding: 30px;
+    margin: 1rem;
+}
